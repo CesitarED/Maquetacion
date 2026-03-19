@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Lee las reseñas de la comunidad gamer en NexusGames. Descubre qué opinan los jugadores sobre los últimos títulos.">
+    <title>Reseñas — NexusGames</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Space Background -->
+    <div class="galaxy-bg">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">NEXUS<span>GAMES</span></a></div>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="juegos.html">Explorar Juegos</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Géneros ▾</a>
+                        <ul class="submenu">
+                            <li><a href="juegos.html#accion">Acción</a></li>
+                            <li><a href="juegos.html#rpg">RPG</a></li>
+                            <li><a href="juegos.html#deportes">Deportes</a></li>
+                            <li><a href="juegos.html#estrategia">Estrategia</a></li>
+                            <li><a href="juegos.html#aventura">Aventura</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="reseñas.html">Reseñas</a></li>
+                    <li><a href="favoritos.html">Favoritos</a></li>
+                </ul>
+            </nav>
+            <form class="search-form" role="search" onsubmit="return false;">
+                <input type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos">
+                <button type="submit" title="Buscar">🔍</button>
+            </form>
+            <div class="header-icons">
+                <a href="favoritos.html" title="Mis Favoritos" aria-label="Mis Favoritos">⭐</a>
+                <button title="Mi Perfil" aria-label="Mi Perfil" onclick="alert('¡Próximamente!')">👤</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="page-banner">
+        <h1>Reseñas de la Comunidad</h1>
+        <p>Opiniones reales de gamers sobre los títulos más populares</p>
+    </section>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Inicio</a> <span>›</span> Reseñas
+    </nav>
+
+    <main>
+
+        <!-- ========== FORMULARIO DE RESEÑA (§2.8) ========== -->
+        <section class="section">
+            <div class="review-form-section">
+                <h2>Escribir una <span class="accent">Reseña</span></h2>
+                <form onsubmit="return false;">
+                    <div class="form-group">
+                        <label for="review-game">Juego</label>
+                        <select id="review-game">
+                            <option value="">Selecciona un juego...</option>
+                            <option>Resident Evil 4 Remake</option>
+                            <option>The Last of Us Part I</option>
+                            <option>God of War Ragnarök</option>
+                            <option>Elden Ring</option>
+                            <option>Cyberpunk 2077</option>
+                            <option>Zelda: Tears of the Kingdom</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Puntuación</label>
+                        <div class="star-rating" id="star-rating">
+                            <button type="button" class="star" data-value="1">★</button>
+                            <button type="button" class="star" data-value="2">★</button>
+                            <button type="button" class="star" data-value="3">★</button>
+                            <button type="button" class="star" data-value="4">★</button>
+                            <button type="button" class="star" data-value="5">★</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="review-text">Tu reseña</label>
+                        <textarea id="review-text" placeholder="Comparte tu experiencia con este juego..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary"
+                        onclick="alert('¡Reseña enviada! Gracias por tu opinión.')">
+                        Enviar Reseña
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ========== LISTADO DE RESEÑAS ========== -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <h2>Todas las <span class="accent">Reseñas</span></h2>
+            </div>
+
+            <!-- Reseña 1 -->
+            <article class="review-full-card">
+                <div class="review-avatar" role="img" aria-label="Avatar del usuario MaxGamer_99">MX</div>
+                <div class="review-body">
+                    <h3>MaxGamer_99</h3>
+                    <div class="review-meta">
+                        <span class="review-game-tag">Resident Evil 4 Remake</span>
+                        <span class="review-stars">★★★★★</span>
+                        <span class="review-date">12 de Marzo, 2026</span>
+                    </div>
+                    <p class="review-text">
+                        Una obra maestra del survival horror. Los gráficos son impresionantes y el combate es mucho más
+                        fluido que el original. ¡Capcom se lució con este remake! La atmósfera del pueblo es increíble y
+                        los enemigos te mantienen en tensión constante. El diseño de niveles es brillante.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Reseña 2 -->
+            <article class="review-full-card">
+                <div class="review-avatar" role="img" aria-label="Avatar del usuario LunaPlayer">LP</div>
+                <div class="review-body">
+                    <h3>LunaPlayer</h3>
+                    <div class="review-meta">
+                        <span class="review-game-tag">God of War Ragnarök</span>
+                        <span class="review-stars">★★★★★</span>
+                        <span class="review-date">10 de Marzo, 2026</span>
+                    </div>
+                    <p class="review-text">
+                        La historia de Kratos y Atreus me hizo llorar. El combate es brutal y los paisajes nórdicos son
+                        una locura. Juego del año sin duda. La evolución de la relación padre-hijo es uno de los mejores
+                        arcos narrativos en la historia de los videojuegos. Santa Monica Studio superó todas las
+                        expectativas.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Reseña 3 -->
+            <article class="review-full-card">
+                <div class="review-avatar" role="img" aria-label="Avatar del usuario DarkKnight_X">DK</div>
+                <div class="review-body">
+                    <h3>DarkKnight_X</h3>
+                    <div class="review-meta">
+                        <span class="review-game-tag">Elden Ring</span>
+                        <span class="review-stars">★★★★☆</span>
+                        <span class="review-date">8 de Marzo, 2026</span>
+                    </div>
+                    <p class="review-text">
+                        FromSoftware en mundo abierto es una combinación increíble. Es desafiante pero justo. El mundo
+                        de las Tierras Intermedias es fascinante y cada área esconde secretos que te motivan a explorar.
+                        La libertad de elegir tu camino y tu build hace que cada partida sea única.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Reseña 4 -->
+            <article class="review-full-card">
+                <div class="review-avatar" role="img" aria-label="Avatar del usuario NightHunter">NH</div>
+                <div class="review-body">
+                    <h3>NightHunter</h3>
+                    <div class="review-meta">
+                        <span class="review-game-tag">The Last of Us Part I</span>
+                        <span class="review-stars">★★★★★</span>
+                        <span class="review-date">5 de Marzo, 2026</span>
+                    </div>
+                    <p class="review-text">
+                        La adaptación al PS5 es magnífica. Los gráficos faciales son increíblemente detallados y las
+                        animaciones le dan una vida nueva a esta historia que nunca envejece. Joel y Ellie son
+                        personajes que se quedan contigo mucho después de terminar el juego.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Reseña 5 -->
+            <article class="review-full-card">
+                <div class="review-avatar" role="img" aria-label="Avatar del usuario CyberNinja">CN</div>
+                <div class="review-body">
+                    <h3>CyberNinja</h3>
+                    <div class="review-meta">
+                        <span class="review-game-tag">Cyberpunk 2077</span>
+                        <span class="review-stars">★★★★☆</span>
+                        <span class="review-date">1 de Marzo, 2026</span>
+                    </div>
+                    <p class="review-text">
+                        Después de las actualizaciones y el DLC Phantom Liberty, este juego finalmente cumple su
+                        promesa. Night City es una de las ciudades más detalladas jamás creadas en un videojuego. Las
+                        misiones secundarias tienen narrativas profundas que rivalizan con las principales.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Reseña 6 -->
+            <article class="review-full-card">
+                <div class="review-avatar" role="img" aria-label="Avatar del usuario ZeldaFan2000">ZF</div>
+                <div class="review-body">
+                    <h3>ZeldaFan2000</h3>
+                    <div class="review-meta">
+                        <span class="review-game-tag">Zelda: Tears of the Kingdom</span>
+                        <span class="review-stars">★★★★★</span>
+                        <span class="review-date">25 de Febrero, 2026</span>
+                    </div>
+                    <p class="review-text">
+                        Nintendo revolucionó el género otra vez. El sistema Ultrahand y la creatividad que permite es
+                        simplemente genial. Puedes resolver cada desafío de mil formas diferentes y eso le da una
+                        rejugabilidad infinita. El mejor Zelda de todos los tiempos.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">NEXUSGAMES</div>
+                <p class="slogan">Tu destino para descubrir, jugar y compartir los mejores videojuegos.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="juegos.html">Explorar Juegos</a></li>
+                    <li><a href="reseñas.html">Reseñas</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Comunidad</h4>
+                <ul>
+                    <li><a href="#">Foros</a></li>
+                    <li><a href="#">Grupos</a></li>
+                    <li><a href="#">Eventos</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 NexusGames. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Aviso de Privacidad</a>
+                <a href="#">Términos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Star rating interactivity
+        document.querySelectorAll('.star-rating .star').forEach(star => {
+            star.addEventListener('click', function () {
+                const val = parseInt(this.dataset.value);
+                document.querySelectorAll('.star-rating .star').forEach(s => {
+                    s.classList.toggle('active', parseInt(s.dataset.value) <= val);
+                });
+            });
+        });
+
+        // Fade-in
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>

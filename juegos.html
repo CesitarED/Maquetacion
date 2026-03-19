@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explora el catálogo completo de videojuegos en NexusGames. Filtra por género, plataforma y precio.">
+    <title>Explorar Juegos — NexusGames</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Space Background -->
+    <div class="galaxy-bg">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+    <!-- ========== HEADER ========== -->
+    <header class="site-header">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">NEXUS<span>GAMES</span></a></div>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="juegos.html">Explorar Juegos</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Géneros ▾</a>
+                        <ul class="submenu">
+                            <li><a href="juegos.html#accion">Acción</a></li>
+                            <li><a href="juegos.html#rpg">RPG</a></li>
+                            <li><a href="juegos.html#deportes">Deportes</a></li>
+                            <li><a href="juegos.html#estrategia">Estrategia</a></li>
+                            <li><a href="juegos.html#aventura">Aventura</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="reseñas.html">Reseñas</a></li>
+                    <li><a href="favoritos.html">Favoritos</a></li>
+                </ul>
+            </nav>
+            <form class="search-form" role="search" onsubmit="return false;">
+                <input type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos">
+                <button type="submit" title="Buscar">🔍</button>
+            </form>
+            <div class="header-icons">
+                <a href="favoritos.html" title="Mis Favoritos" aria-label="Mis Favoritos">⭐</a>
+                <button title="Mi Perfil" aria-label="Mi Perfil" onclick="alert('¡Próximamente!')">👤</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="page-banner">
+        <h1>Explorar Juegos</h1>
+        <p>Descubre tu próximo título favorito entre nuestro catálogo completo</p>
+    </section>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Inicio</a> <span>›</span> Explorar Juegos
+    </nav>
+
+    <main>
+
+        <!-- Genre pills filter -->
+        <div class="section" style="padding-bottom:0;">
+            <div class="genre-pills">
+                <button class="genre-pill active">Todos</button>
+                <button class="genre-pill" id="accion">Acción</button>
+                <button class="genre-pill" id="rpg">RPG</button>
+                <button class="genre-pill" id="deportes">Deportes</button>
+                <button class="genre-pill" id="estrategia">Estrategia</button>
+                <button class="genre-pill" id="aventura">Aventura</button>
+            </div>
+        </div>
+
+        <!-- Catálogo 70/30 layout -->
+        <section class="section fade-in">
+            <div class="catalog-layout">
+
+                <!-- 70% Main catalog -->
+                <div class="catalog-main">
+                    <div class="games-grid" id="games-grid">
+
+                        <article class="game-card" data-genre="accion" data-platform="pc,playstation,xbox">
+                            <div class="card-image">
+                                <img src="img/re4.png" alt="Portada del juego Resident Evil 4 Remake">
+                                <span class="card-badge">Acción</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Resident Evil 4 Remake</h3>
+                                <h5 class="card-genre">Survival Horror • Acción</h5>
+                                <h6>Capcom • 2023</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)">❤️ <span>324</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)">⭐ Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card" data-genre="aventura" data-platform="pc,playstation">
+                            <div class="card-image">
+                                <img src="img/tlou.png" alt="Portada del juego The Last of Us Part I">
+                                <span class="card-badge">Aventura</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>The Last of Us Part I</h3>
+                                <h5 class="card-genre">Acción-Aventura • Narrativo</h5>
+                                <h6>Naughty Dog • 2022</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)">❤️ <span>587</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)">⭐ Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card" data-genre="accion" data-platform="pc,playstation">
+                            <div class="card-image">
+                                <img src="img/gow.png" alt="Portada del juego God of War Ragnarök">
+                                <span class="card-badge">Acción</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>God of War Ragnarök</h3>
+                                <h5 class="card-genre">Acción • Mitología Nórdica</h5>
+                                <h6>Santa Monica Studio • 2022</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)">❤️ <span>712</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)">⭐ Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card" data-genre="rpg" data-platform="pc,playstation,xbox">
+                            <div class="card-image">
+                                <img src="img/eldenring.png" alt="Portada del juego Elden Ring">
+                                <span class="card-badge">RPG</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Elden Ring</h3>
+                                <h5 class="card-genre">RPG • Mundo Abierto</h5>
+                                <h6>FromSoftware • 2022</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)">❤️ <span>943</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)">⭐ Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card" data-genre="rpg" data-platform="pc,playstation,xbox">
+                            <div class="card-image">
+                                <img src="img/hero-banner.png" alt="Portada del juego Cyberpunk 2077">
+                                <span class="card-badge">RPG</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Cyberpunk 2077</h3>
+                                <h5 class="card-genre">RPG • Mundo Abierto • Sci-Fi</h5>
+                                <h6>CD Projekt Red • 2020</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)">❤️ <span>456</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)">⭐ Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card" data-genre="aventura" data-platform="switch">
+                            <div class="card-image">
+                                <img src="img/game-cards.png" alt="Portada del juego Zelda: Tears of the Kingdom">
+                                <span class="card-badge">Aventura</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Zelda: Tears of the Kingdom</h3>
+                                <h5 class="card-genre">Aventura • Mundo Abierto</h5>
+                                <h6>Nintendo • 2023</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)">❤️ <span>831</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)">⭐ Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+
+                    <!-- Resultado de filtro -->
+                    <p id="filter-result"
+                        style="text-align:center; color:var(--text-secondary); margin-top:1rem; display:none;">
+                        No se encontraron juegos con los filtros seleccionados.
+                    </p>
+                </div>
+
+                <!-- 30% Sidebar -->
+                <aside class="catalog-sidebar">
+                    <h3>Filtros</h3>
+
+                    <div class="filter-group">
+                        <h5>Género</h5>
+                        <label><input type="checkbox" name="genre" value="accion"> Acción</label>
+                        <label><input type="checkbox" name="genre" value="rpg"> RPG</label>
+                        <label><input type="checkbox" name="genre" value="deportes"> Deportes</label>
+                        <label><input type="checkbox" name="genre" value="estrategia"> Estrategia</label>
+                        <label><input type="checkbox" name="genre" value="aventura"> Aventura</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h5>Plataforma</h5>
+                        <label><input type="checkbox" name="platform" value="pc"> PC</label>
+                        <label><input type="checkbox" name="platform" value="playstation"> PlayStation</label>
+                        <label><input type="checkbox" name="platform" value="xbox"> Xbox</label>
+                        <label><input type="checkbox" name="platform" value="switch"> Nintendo Switch</label>
+                    </div>
+
+                    <button class="btn-primary" id="btn-filter" style="width:100%; margin-top:1rem;">Aplicar
+                        Filtros</button>
+                    <button class="btn-secondary" id="btn-clear"
+                        style="width:100%; margin-top:0.5rem; font-size:0.813rem;">Limpiar Filtros</button>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- Tabla de comparación (§2.9) -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <h2>Comparación de <span class="accent">Juegos</span></h2>
+                <p>Compara títulos antes de decidir</p>
+            </div>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Juego</th>
+                        <th>Plataformas</th>
+                        <th>Puntuación</th>
+                        <th>Género</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Resident Evil 4 Remake</td>
+                        <td>PC, PS4, PS5, Xbox</td>
+                        <td>★★★★★ 9.5</td>
+                        <td>Survival Horror</td>
+                    </tr>
+                    <tr>
+                        <td>The Last of Us Part I</td>
+                        <td>PC, PS5</td>
+                        <td>★★★★★ 9.2</td>
+                        <td>Acción-Aventura</td>
+                    </tr>
+                    <tr>
+                        <td>God of War Ragnarök</td>
+                        <td>PS4, PS5, PC</td>
+                        <td>★★★★★ 9.7</td>
+                        <td>Acción</td>
+                    </tr>
+                    <tr>
+                        <td>Elden Ring</td>
+                        <td>PC, PS4, PS5, Xbox</td>
+                        <td>★★★★☆ 9.4</td>
+                        <td>RPG</td>
+                    </tr>
+                    <tr>
+                        <td>Cyberpunk 2077</td>
+                        <td>PC, PS5, Xbox</td>
+                        <td>★★★★☆ 8.5</td>
+                        <td>RPG</td>
+                    </tr>
+                    <tr>
+                        <td>Zelda: TotK</td>
+                        <td>Nintendo Switch</td>
+                        <td>★★★★★ 9.6</td>
+                        <td>Aventura</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">NEXUSGAMES</div>
+                <p class="slogan">Tu destino para descubrir, jugar y compartir los mejores videojuegos.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="juegos.html">Explorar Juegos</a></li>
+                    <li><a href="reseñas.html">Reseñas</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Comunidad</h4>
+                <ul>
+                    <li><a href="#">Foros</a></li>
+                    <li><a href="#">Grupos</a></li>
+                    <li><a href="#">Eventos</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 NexusGames. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Aviso de Privacidad</a>
+                <a href="#">Términos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleLike(btn) {
+            btn.classList.toggle('liked');
+            const countSpan = btn.querySelector('span');
+            let count = parseInt(countSpan.textContent);
+            countSpan.textContent = btn.classList.contains('liked') ? count + 1 : count - 1;
+        }
+
+        function toggleFav(btn) {
+            btn.classList.toggle('favorited');
+            btn.innerHTML = btn.classList.contains('favorited') ? '⭐ Guardado' : '⭐ Favorito';
+        }
+
+        // ==========================================
+        //  FILTRADO FUNCIONAL
+        // ==========================================
+        const allCards = document.querySelectorAll('#games-grid .game-card');
+        const filterResult = document.getElementById('filter-result');
+
+        function applyFilters() {
+            // Leer checkboxes marcados
+            const checkedGenres = [...document.querySelectorAll('input[name="genre"]:checked')].map(cb => cb.value);
+            const checkedPlatforms = [...document.querySelectorAll('input[name="platform"]:checked')].map(cb => cb.value);
+
+            let visibleCount = 0;
+
+            allCards.forEach(card => {
+                const cardGenre = card.dataset.genre;
+                const cardPlatforms = card.dataset.platform.split(',');
+
+                // Si no hay filtros marcados en un grupo → mostrar todos de ese grupo
+                const genreMatch = checkedGenres.length === 0 || checkedGenres.includes(cardGenre);
+                const platformMatch = checkedPlatforms.length === 0 || cardPlatforms.some(p => checkedPlatforms.includes(p));
+
+                if (genreMatch && platformMatch) {
+                    card.style.display = '';
+                    card.style.animation = 'fadeInUp 0.4s ease forwards';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            // Mostrar/ocultar mensaje "no results"
+            filterResult.style.display = visibleCount === 0 ? 'block' : 'none';
+        }
+
+        // Botón "Aplicar Filtros"
+        document.getElementById('btn-filter').addEventListener('click', applyFilters);
+
+        // Botón "Limpiar Filtros"
+        document.getElementById('btn-clear').addEventListener('click', () => {
+            document.querySelectorAll('.catalog-sidebar input[type="checkbox"]').forEach(cb => cb.checked = false);
+            allCards.forEach(card => {
+                card.style.display = '';
+                card.style.animation = 'fadeInUp 0.4s ease forwards';
+            });
+            filterResult.style.display = 'none';
+            // Reset genre pills
+            document.querySelectorAll('.genre-pill').forEach(p => p.classList.remove('active'));
+            document.querySelector('.genre-pill').classList.add('active'); // "Todos"
+        });
+
+        // Genre pills también filtran
+        document.querySelectorAll('.genre-pill').forEach(pill => {
+            pill.addEventListener('click', () => {
+                document.querySelectorAll('.genre-pill').forEach(p => p.classList.remove('active'));
+                pill.classList.add('active');
+
+                const genre = pill.id; // 'accion', 'rpg', etc. — vacío para "Todos"
+
+                // Desmarcar todos los checkboxes de género
+                document.querySelectorAll('input[name="genre"]').forEach(cb => cb.checked = false);
+
+                if (genre) {
+                    // Marcar solo el checkbox correspondiente
+                    const cb = document.querySelector(`input[name="genre"][value="${genre}"]`);
+                    if (cb) cb.checked = true;
+                }
+
+                applyFilters();
+            });
+        });
+
+        // Fade-in
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="NexusGames — Plataforma de videojuegos y comunidad gamer. Explora juegos, lee reseñas, mira trailers y descubre tu próximo título favorito.">
+    <title>NexusGames — Plataforma de Videojuegos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Space Background -->
+    <div class="galaxy-bg">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+    <!-- ========== HEADER STICKY (§1.2) ========== -->
+    <header class="site-header">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html">NEXUS<span>GAMES</span></a>
+            </div>
+
+            <!-- Nav principal (§1.3 — 5 ítems) -->
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="juegos.html">Explorar Juegos</a></li>
+                    <li class="has-submenu">
+                        <a href="#">Géneros ▾</a>
+                        <ul class="submenu">
+                            <li><a href="juegos.html#accion">Acción</a></li>
+                            <li><a href="juegos.html#rpg">RPG</a></li>
+                            <li><a href="juegos.html#deportes">Deportes</a></li>
+                            <li><a href="juegos.html#estrategia">Estrategia</a></li>
+                            <li><a href="juegos.html#aventura">Aventura</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="reseñas.html">Reseñas</a></li>
+                    <li><a href="favoritos.html">Favoritos</a></li>
+                </ul>
+            </nav>
+
+            <!-- Barra de búsqueda (§2.8) -->
+            <form class="search-form" role="search" onsubmit="return false;">
+                <input type="search" placeholder="Buscar juegos..." aria-label="Buscar juegos">
+                <button type="submit" title="Buscar">🔍</button>
+            </form>
+
+            <!-- Iconos header (§1.2) -->
+            <div class="header-icons">
+                <a href="favoritos.html" title="Mis Favoritos" aria-label="Mis Favoritos">⭐</a>
+                <button title="Mi Perfil" aria-label="Mi Perfil" onclick="alert('¡Próximamente!')">👤</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ========== HERO (1 columna completa) ========== -->
+        <section class="hero galaxy-hero" id="hero">
+            <div class="hero-overlay"
+                style="background: radial-gradient(circle at center, transparent 0%, var(--bg-primary) 100%);"></div>
+            <div class="hero-content">
+                <span class="hero-badge">Explora el Universo Gamer =D </span>
+                <h1>Bienvenido a NexusGames</h1>
+                <p>
+                    Tu plataforma definitiva para descubrir, explorar y guardar tus videojuegos favoritos.
+                    Adéntrate en un universo infinito de aventuras de nueva generación.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="window.location.href='juegos.html'">
+                        Explorar Catálogo
+                    </button>
+                    <button class="btn-secondary" onclick="window.location.href='reseñas.html'">
+                        Ver Reseñas
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== JUEGOS DESTACADOS (§1.4 orden de contenido) ========== -->
+        <section class="section fade-in" id="juegos-destacados">
+            <div class="section-header">
+                <h2>Juegos <span class="accent">Destacados</span></h2>
+                <p>Los títulos más aclamados por la comunidad</p>
+            </div>
+
+            <div class="games-grid">
+
+                <!-- Card 1 -->
+                <article class="game-card">
+                    <div class="card-image">
+                        <img src="img/re4.png" alt="Portada del juego Resident Evil 4 Remake">
+                        <span class="card-badge">⬆ Trending</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Resident Evil 4 Remake</h3>
+                        <h5 class="card-genre">Survival Horror • Acción</h5>
+                        <h6>Capcom • 2023</h6>
+                        <div class="card-actions">
+                            <button class="btn-like" onclick="toggleLike(this)" aria-label="Me gusta">❤️
+                                <span>324</span></button>
+                            <button class="btn-fav" onclick="toggleFav(this)" aria-label="Agregar a favoritos">⭐
+                                Favorito</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="game-card">
+                    <div class="card-image">
+                        <img src="img/tlou.png" alt="Portada del juego The Last of Us Part I">
+                        <span class="card-badge">⬆ Trending</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>The Last of Us Part I</h3>
+                        <h5 class="card-genre">Acción-Aventura • Narrativo</h5>
+                        <h6>Naughty Dog • 2022</h6>
+                        <div class="card-actions">
+                            <button class="btn-like" onclick="toggleLike(this)" aria-label="Me gusta">❤️
+                                <span>587</span></button>
+                            <button class="btn-fav" onclick="toggleFav(this)" aria-label="Agregar a favoritos">⭐
+                                Favorito</button>
+                            <span class="card-price">$49.99</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="game-card">
+                    <div class="card-image">
+                        <img src="img/gow.png" alt="Portada del juego God of War Ragnarök">
+                        <span class="card-badge">🏆 GOTY</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>God of War Ragnarök</h3>
+                        <h5 class="card-genre">Acción • Mitología Nórdica</h5>
+                        <h6>Santa Monica Studio • 2022</h6>
+                        <div class="card-actions">
+                            <button class="btn-like" onclick="toggleLike(this)" aria-label="Me gusta">❤️
+                                <span>712</span></button>
+                            <button class="btn-fav" onclick="toggleFav(this)" aria-label="Agregar a favoritos">⭐
+                                Favorito</button>
+                            <span class="card-price">$69.99</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== CATÁLOGO POR GÉNERO (§1.4 — 2 columnas 70/30) ========== -->
+        <section class="section fade-in" id="catalogo-genero">
+            <div class="section-header">
+                <h2>Explorar por <span class="accent">Género</span></h2>
+                <p>Filtra y descubre juegos según tu estilo favorito</p>
+            </div>
+
+            <div class="catalog-layout">
+                <!-- Área principal 70% -->
+                <div class="catalog-main">
+                    <div class="games-grid">
+
+                        <article class="game-card">
+                            <div class="card-image">
+                                <img src="img/eldenring.png" alt="Portada del juego Elden Ring">
+                                <span class="card-badge">RPG</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Elden Ring</h3>
+                                <h5 class="card-genre">RPG • Mundo Abierto</h5>
+                                <h6>FromSoftware • 2022</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)" aria-label="Me gusta">❤️
+                                        <span>943</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)" aria-label="Agregar a favoritos">⭐
+                                        Favorito</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card">
+                            <div class="card-image">
+                                <img src="img/hero-banner.png" alt="Portada del juego Cyberpunk 2077">
+                                <span class="card-badge">RPG</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Cyberpunk 2077</h3>
+                                <h5 class="card-genre">RPG • Mundo Abierto • Sci-Fi</h5>
+                                <h6>CD Projekt Red • 2020</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)" aria-label="Me gusta">❤️
+                                        <span>456</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)" aria-label="Agregar a favoritos">⭐
+                                        Favorito</button>
+                                    <span class="card-price">$39.99</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="game-card">
+                            <div class="card-image">
+                                <img src="img/game-cards.png" alt="Portada del juego Zelda: Tears of the Kingdom">
+                                <span class="card-badge">Aventura</span>
+                            </div>
+                            <div class="card-info">
+                                <h3>Zelda: Tears of the Kingdom</h3>
+                                <h5 class="card-genre">Aventura • Mundo Abierto</h5>
+                                <h6>Nintendo • 2023</h6>
+                                <div class="card-actions">
+                                    <button class="btn-like" onclick="toggleLike(this)" aria-label="Me gusta">❤️
+                                        <span>831</span></button>
+                                    <button class="btn-fav" onclick="toggleFav(this)" aria-label="Agregar a favoritos">⭐
+                                        Favorito</button>
+                                    <span class="card-price">$69.99</span>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- Sidebar filtros 30% (§1.4) -->
+                <aside class="catalog-sidebar">
+                    <h3>Filtros</h3>
+
+                    <div class="filter-group">
+                        <h5>Género</h5>
+                        <label><input type="checkbox" checked> Acción</label>
+                        <label><input type="checkbox" checked> RPG</label>
+                        <label><input type="checkbox"> Deportes</label>
+                        <label><input type="checkbox"> Estrategia</label>
+                        <label><input type="checkbox" checked> Aventura</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h5>Plataforma</h5>
+                        <label><input type="checkbox" checked> PC</label>
+                        <label><input type="checkbox" checked> PlayStation</label>
+                        <label><input type="checkbox"> Xbox</label>
+                        <label><input type="checkbox"> Nintendo Switch</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h5>Precio</h5>
+                        <label><input type="checkbox"> Gratis</label>
+                        <label><input type="checkbox" checked> Hasta $30</label>
+                        <label><input type="checkbox" checked> Hasta $60</label>
+                        <label><input type="checkbox"> $60+</label>
+                    </div>
+
+                    <button class="btn-primary" style="width:100%; margin-top:0.5rem;">Aplicar Filtros</button>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ========== TRAILERS ========== -->
+        <section class="section fade-in" id="trailers">
+            <div class="section-header">
+                <h2>Últimos <span class="accent">Trailers</span></h2>
+                <p>Mira los avances más recientes de la industria</p>
+            </div>
+
+            <div class="trailers-grid">
+                <div class="trailer-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/Ig8FnBLCkS8"
+                            title="Trailer oficial de Resident Evil 4 Remake"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="trailer-info">
+                        <h3>Resident Evil 4 Remake — Trailer Oficial</h3>
+                        <p>Capcom • 2023</p>
+                    </div>
+                </div>
+
+                <div class="trailer-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/CxVyaNha6HY"
+                            title="Trailer oficial de God of War Ragnarök"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="trailer-info">
+                        <h3>God of War Ragnarök — Trailer de Lanzamiento</h3>
+                        <p>Santa Monica Studio • 2022</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== RESEÑAS RECIENTES (§1.4 orden) ========== -->
+        <section class="section fade-in" id="resenas">
+            <div class="section-header">
+                <h2>Reseñas <span class="accent">Recientes</span></h2>
+                <p>Lo que dicen los gamers sobre sus títulos favoritos</p>
+            </div>
+
+            <div class="reviews-grid">
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" role="img" aria-label="Avatar del usuario MaxGamer_99">MX</div>
+                        <div class="review-user-info">
+                            <h4>MaxGamer_99</h4>
+                            <span class="review-game">Resident Evil 4 Remake</span>
+                        </div>
+                    </div>
+                    <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <p class="review-text">
+                        "Una obra maestra del survival horror. Los gráficos son impresionantes y el combate es mucho más
+                        fluido que el original. ¡Capcom se lució con este remake!"
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" role="img" aria-label="Avatar del usuario LunaPlayer">LP</div>
+                        <div class="review-user-info">
+                            <h4>LunaPlayer</h4>
+                            <span class="review-game">God of War Ragnarök</span>
+                        </div>
+                    </div>
+                    <div class="review-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                    <p class="review-text">
+                        "La historia de Kratos y Atreus me hizo llorar. El combate es brutal y los paisajes nórdicos son
+                        una locura. Juego del año sin duda."
+                    </p>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" role="img" aria-label="Avatar del usuario DarkKnight_X">DK</div>
+                        <div class="review-user-info">
+                            <h4>DarkKnight_X</h4>
+                            <span class="review-game">Elden Ring</span>
+                        </div>
+                    </div>
+                    <div class="review-stars" aria-label="4 de 5 estrellas">★★★★☆</div>
+                    <p class="review-text">
+                        "FromSoftware en mundo abierto es una combinación increíble. Es desafiante pero justo.
+                        El mundo de las Tierras Intermedias es fascinante."
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER (§1.5) ========== -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">NEXUSGAMES</div>
+                <p class="slogan">Tu destino para descubrir, jugar y compartir los mejores videojuegos con la comunidad
+                    gamer.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="juegos.html">Explorar Juegos</a></li>
+                    <li><a href="reseñas.html">Reseñas</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Comunidad</h4>
+                <ul>
+                    <li><a href="#">Foros</a></li>
+                    <li><a href="#">Grupos</a></li>
+                    <li><a href="#">Eventos</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Centro de Ayuda</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 NexusGames. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Aviso de Privacidad</a>
+                <a href="#">Términos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script>
+        // --- Toggle Like (§2.10 — 1 clic agregar favoritos) ---
+        function toggleLike(btn) {
+            btn.classList.toggle('liked');
+            const countSpan = btn.querySelector('span');
+            let count = parseInt(countSpan.textContent);
+            if (btn.classList.contains('liked')) {
+                countSpan.textContent = count + 1;
+            } else {
+                countSpan.textContent = count - 1;
+            }
+        }
+
+        // --- Toggle Favorito ---
+        function toggleFav(btn) {
+            btn.classList.toggle('favorited');
+            if (btn.classList.contains('favorited')) {
+                btn.innerHTML = '⭐ Guardado';
+            } else {
+                btn.innerHTML = '⭐ Favorito';
+            }
+        }
+
+        // --- Fade-in on Scroll (Intersection Observer) ---
+        const faders = document.querySelectorAll('.fade-in');
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        faders.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
